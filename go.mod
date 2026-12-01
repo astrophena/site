@@ -10,7 +10,7 @@ require (
 	github.com/tdewolff/minify/v2 v2.24.24
 	go.astrophena.name/base v0.26.0
 	go.starlark.net v0.0.0-20260708150628-5395d018f003
-	golang.org/x/sync v0.24.0
+	golang.org/x/sync v0.25.0
 	rsc.io/markdown v0.0.0-20241212154241-6bf72452917f
 )
 
