@@ -8,7 +8,7 @@ require (
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/gorilla/feeds v1.2.0
 	github.com/tdewolff/minify/v2 v2.25.0
-	go.astrophena.name/base v0.26.0
+	go.astrophena.name/base v0.26.2
 	go.starlark.net v0.0.0-20260708150628-5395d018f003
 	golang.org/x/sync v0.25.0
 	rsc.io/markdown v0.0.0-20241212154241-6bf72452917f
@@ -28,12 +28,12 @@ require (
 	github.com/tdewolff/parse/v2 v2.25.0 // indirect
 	go.abhg.dev/doc2go v0.12.2 // indirect
 	golang.org/x/exp/typeparams v0.0.0-20260820142414-ca536658362e // indirect
-	golang.org/x/mod v0.41.0 // indirect
+	golang.org/x/mod v0.43.0 // indirect
 	golang.org/x/net v0.62.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/term v0.47.0 // indirect
-	golang.org/x/text v0.43.0 // indirect
-	golang.org/x/tools v0.51.0 // indirect
+	golang.org/x/term v0.48.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/tools v0.52.0 // indirect
 	honnef.co/go/tools v0.8.2 // indirect
 )
 
